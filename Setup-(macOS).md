@@ -1,5 +1,3 @@
-# Setup (macOS)
-
 In order to compile and run Panix on macOS, some packages must first be installed using the [Brew](https://brew.sh/) package manager. Many of these packages likely exist for the MacPorts package manager, but Brew is recommended due to it not requiring `sudo` and having better dependency management.
 
 ## Required Packages
