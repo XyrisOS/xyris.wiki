@@ -14,7 +14,7 @@ That's it! Because Panix uses Docker, very few packages need to be installed on 
 
 Once Python 3 is installed along with PiP 3, install the [`scuba`](https://pypi.org/project/scuba/) package. Scuba is an easy to use Docker image wrapper that allows for easy to use compilation commands.
 
-Details on Scuba are available on [their Github page](https://pypi.org/project/scuba/).
+Details on Scuba are available on [its Github page](https://pypi.org/project/scuba/).
 
 ### Contributing (Quick Start)
 
