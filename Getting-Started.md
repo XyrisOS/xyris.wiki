@@ -23,8 +23,9 @@ If you plan on contributing to Panix, please fork the repository so you can open
 0. Install required packages (and optional packages to run Panix using official methods)
 1. Clone the Repo (SSH: `git clone git@github.com:panix-os/Panix.git` HTTPS: `https://github.com/panix-os/Panix.git`)
 2. Update Git Submodules (`git submodule update --init`)
-3. Build (`scuba build`)
-4. Run (`make run`)
+3. Build kernel (`scuba build`)
+4. Build image (`scuba image`)
+5. Run in Qemu (`make run`)
 
 ### Scuba Commands
 
