@@ -16,6 +16,16 @@ Once Python 3 is installed along with PiP 3, install the [`scuba`](https://pypi.
 
 Details on Scuba are available on [their Github page](https://pypi.org/project/scuba/).
 
+### Cloning the Project
+
+If you plan on contributing to Panix, please fork the repository so you can open Merge Requests. Once forked, replace the URLs in the following steps with the URL to the appropriate fork.
+
+0. Install required packages (and optional packages to run Panix using official methods)
+1. Clone the Repo (SSH: `git clone git@github.com:panix-os/Panix.git` HTTPS: `https://github.com/panix-os/Panix.git`)
+2. Update Git Submodules (`git submodule update --init`)
+3. Build (`scuba build`)
+4. Run (`make run`)
+
 ### Scuba Commands
 
 The following scuba commands are available in order to simplify common tasks.
