@@ -1,6 +1,6 @@
 Welcome to the Panix project! This guide is will detail the software necessary to build the Panix kernel and all related software. Fortunately, Panix has a lot of work put into the build system which should make it easier to work with than other projects.
 
-While it it recommended that a Linux system is used, macOS is also viable. Unfortunately Windows is not officially supported, though it should be possible to get working.
+While it it recommended that a Linux system is used, macOS is also viable. Unfortunately Windows is not officially supported, though it should be possible to get working. If you are new to Linux and development on Linux, it is recommended that you use Virtual Machine software, like [VMWare Player](https://www.vmware.com/products/workstation-player.html) or [VMWare Fusion](https://www.vmware.com/products/fusion.html), to run Ubuntu. Both version of VMWare have free, non-commercial licenses available. While some may disagree with the decision to recommend Ubuntu, it has all of the packages needed to work on Panix, and it is usually beginner friendly.
 
 ### Required Packages
 * Python 3
