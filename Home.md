@@ -1,3 +1,3 @@
-Welcome to the Panix wiki!
+## Welcome to the Panix wiki!
 
-(We'll get around to filling this out at some point, I swear...)
+If you are new to the project, please start with the [Getting Started Guide](https://github.com/panix-os/Panix/wiki/Getting-Started).
