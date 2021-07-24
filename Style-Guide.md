@@ -34,7 +34,7 @@ NamespaceIndentation: None
     * Usage:
         1. Right click within the code editor view to view the context menu.
         2. Click "Format Document"
-* VIM:
+* Vim Family:
     * First time setup:
         1. Install `clang-tidy` package
         2. `wget https://raw.githubusercontent.com/llvm/llvm-project/main/clang/tools/clang-format/clang-format.py`
