@@ -11,3 +11,7 @@ If further help is required, or if you want a place to talk with other contribut
 If you are new to the project, please start with the [Getting Started Guide](https://github.com/panix-os/Panix/wiki/Getting-Started). Once your code is ready to be merged into the Panix project, please visit the [Pull Requests](https://github.com/panix-os/panix/wiki/Pull-Requests) wiki page for the pull request guidelines.
 
 Thank you for helping make Panix even better!
+
+### Social Media
+
+* [**Discord**](https://discord.gg/FNbZMr7p9d)
