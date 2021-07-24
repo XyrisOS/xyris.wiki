@@ -22,3 +22,15 @@ BraceWrapping:
     AfterFunction: true
 NamespaceIndentation: None
 ```
+
+### IDE Extensions
+
+* Visual Studio Code: [clang-format](https://marketplace.visualstudio.com/items?itemName=xaver.clang-format)
+    * First time setup:
+        1. Right click within the code editor view to view the context menu.
+        2. Click "Format Document With..."
+        3. Click "Configure Default Formatter..."
+        4. Click "Clang-Format"
+    * Usage:
+        1. Right click within the code editor view to view the context menu.
+        2. Click "Format Document"
