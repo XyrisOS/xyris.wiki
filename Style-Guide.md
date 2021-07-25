@@ -40,8 +40,8 @@ NamespaceIndentation: None
         2. `wget https://raw.githubusercontent.com/llvm/llvm-project/main/clang/tools/clang-format/clang-format.py`
         3. `mv clang-format.py /usr/local/bin/clang-format.py`
         4. Add the following lines to `.vimrc`
-            * `map <C-K> :py3f ~/clang-format.py<cr>`
-            * `imap <C-K> <c-o>:py3f ~/clang-format.py<cr>`
+            * `map <C-K> :py3f /usr/local/bin/clang-format.py<cr>`
+            * `imap <C-K> <c-o>:py3f /usr/local/bin/clang-format.py<cr>`
     * Usage:
         1. Format current line with `Ctrl+K`
         2. Format multiple lines with `Ctrl+K` in visual mode
