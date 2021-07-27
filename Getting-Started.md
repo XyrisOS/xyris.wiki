@@ -21,10 +21,10 @@ Details on Scuba are available on [its Github page](https://pypi.org/project/scu
 If you plan on contributing to Panix, please fork the repository so you can open Merge Requests. Once forked, replace the URLs in the following steps with the URL to the appropriate fork.
 
 0. Install required packages (and optional packages to run Panix using official methods)
-1. Create a PAT for Docker, as described [here](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-container-registry#authenticating-to-the-container-registry).
-    * Start with step #1.
-    * Following these steps allows `scuba` to access Github's Docker registry.
-    * In step #3, replace `ghcr.io` with `docker.pkg.github.com`.
+1. Create a PAT for Docker, as described [here](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-container-registry#authenticating-to-the-container-registry). Following these steps allows `scuba` to access Github's Docker registry.
+    * Create a new PAT (Personal Access Token) [here](https://github.com/settings/tokens/new?scopes=read:packages).
+    * Copy the generated PAT token.
+    * Login to the Github registry (`docker login docker.pkg.github.com`) and enter your PAT.
 2. Clone the Repo (SSH: `git clone git@github.com:panix-os/Panix.git` HTTPS: `https://github.com/panix-os/Panix.git`)
 3. Update Git Submodules (`git submodule update --init`)
 4. Build kernel (`scuba build`)
