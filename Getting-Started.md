@@ -5,9 +5,9 @@ While it it recommended that a Linux system is used, macOS is also viable. Unfor
 ### Required Packages
 * Python 3
     * PiP 3 (Python Package Manager)
-* Docker
+* Docker (Instructions [here](https://linuxize.com/post/how-to-install-and-use-docker-on-ubuntu-20-04/) for Ubuntu)
 * `make`
-* `qemu` (Optional)
+* `qemu`
     * `qemu-system-i386`
 
 That's it! Because Panix uses Docker, very few packages need to be installed on the host system. This helps ensure that all software being used for compilation is managed by the Panix contributors and that all software used by all contributors is of the same version and configuration.
