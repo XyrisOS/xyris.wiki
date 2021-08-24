@@ -1,6 +1,6 @@
-Panix uses a modified version of the WebKit style guide, which is also used by SerenityOS. We believe it provides the best looking code while also being the simplest to understand. In order to help new Panix contributors, a `.clang-format` file is provided so that `clang-tidy` can be run on Panix source to have it comply with the style guide.
+Xyris uses a modified version of the WebKit style guide, which is also used by SerenityOS. We believe it provides the best looking code while also being the simplest to understand. In order to help new Xyris contributors, a `.clang-format` file is provided so that `clang-tidy` can be run on Xyris source to have it comply with the style guide.
 
-Please note that not all Panix source complies with this style guide due to the fact that for a significant amount of time, a style guide was not used. If you are working with non-conforming code, please update it to conform to the style guide.
+Please note that not all Xyris source complies with this style guide due to the fact that for a significant amount of time, a style guide was not used. If you are working with non-conforming code, please update it to conform to the style guide.
 
 VSCode and CLion both include extensions (either internal or external) that allow in-IDE formatting of source using `clang-tidy`.
 
