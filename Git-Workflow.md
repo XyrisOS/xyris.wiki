@@ -1,4 +1,4 @@
-Using Git properly is a big part of contributing to open source projects. This guide is designed to help detail what the average Panix Git workflow looks like so that you can contribute better code, faster.
+Using Git properly is a big part of contributing to open source projects. This guide is designed to help detail what the average Xyris Git workflow looks like so that you can contribute better code, faster.
 
 # Preparation
 
