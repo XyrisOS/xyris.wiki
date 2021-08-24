@@ -1,1 +1,1 @@
-Copyright the Panix contributors. All rights reserved.
+Copyright the Xyris contributors. All rights reserved.
