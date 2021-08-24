@@ -1,6 +1,6 @@
 ## Welcome to the Xyris wiki!
 
-Xyris is a small, hobbyist kernel with the goal of becoming a fully-fledged microkernel with an emphasis on usability and security. Having now undergone three rewrites from the ground up, Panix has come a long way since its first start in 2018.
+Xyris is a small, hobbyist kernel with the goal of becoming a fully-fledged microkernel with an emphasis on usability and security. Having now undergone three rewrites from the ground up, Xyris has come a long way since its first start in 2018.
 
 This wiki is designed to help convey information about Xyris and the Xyris repo, from how to compile the kernel to submitting a pull request and more.
 
