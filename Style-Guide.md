@@ -6,7 +6,7 @@ VSCode and CLion both include extensions (either internal or external) that allo
 
 [WebKit Style Guide](https://webkit.org/code-style-guidelines/)
 
-### `.clang-format`:
+### `.clang-format`
 ```
 ---
 Language: Cpp
