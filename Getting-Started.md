@@ -52,4 +52,6 @@ Execute these commands as `scuba [command]`.
 
 ### Running
 
-Unfortunately the Xyris docker image used by Scuba does not have `Qemu` installed, which is what the Xyris contributors use by default. If `make` and `qemu-system-i386` are both installed, then the `make run` command can be used to launch the Xyris `.img` image in Qemu. Otherwise, Virtual Machine software such as Virtualbox, VMWare, or Bochs should work, though they are not officially supported.
+The Xyris docker image used by Scuba does not have `Qemu` installed, which is what the Xyris contributors use by default. If `make` and `qemu-system-i386` are both installed, then the `make run` command can be used to launch the Xyris `.img` image in Qemu. Otherwise, Virtual Machine software such as Virtualbox, VMWare, or Bochs should work, though they are not officially supported.
+
+Additionally, VSCode is the IDE of choice for Xyris development, and as such, there are pre-made tasks for building, testing, and running Xyris.
