@@ -2,7 +2,31 @@ Welcome to the Xyris project! This guide is will detail the software necessary t
 
 While it it recommended that a Linux system is used, macOS is also viable. Unfortunately Windows is not officially supported, though it should be possible to get working. If you are new to Linux and development on Linux, it is recommended that you use Virtual Machine software, like [VMWare Player](https://www.vmware.com/products/workstation-player.html) or [VMWare Fusion](https://www.vmware.com/products/fusion.html), to run Ubuntu. Both version of VMWare have free, non-commercial licenses available. While some may disagree with the decision to recommend Ubuntu, it has all of the packages needed to work on Xyris, and it is usually beginner friendly.
 
-### Required Packages
+### Important Notes
+
+This wiki assumes that the end user will be building Xyris on an x86(_64) machine. If this assumption is true, continue to the **Required Packages (Standard Method)** section.
+
+While Docker will work for other architectures, such as Apple's M-series ARM processors, the performance will be significantly degraded. As such, it may be more desirable to compile the toolchain manually for non-x86(_64) host machines.
+
+#### Apple M-series
+
+Currently GCC does not support compiling for Apple's M-series processors. However, there is a `brew` package that uses a patched branch of GCC 11.1.0, which is one version behind the `xyris-build` Docker image's copy of GCC. There should not be any noticeable difference.
+
+Please ensure the Xcode Command Line Tools are installed:
+* `xcode-select --install`
+
+The following packages should be installed via `brew`:
+* `i686-elf-binutils`
+* `i686-elf-gcc`
+* `nasm`
+* `qemu`
+* `make`
+
+Xyris also requires [`echfs-utils`](https://github.com/echfs/echfs). The `fuse` binary **does not work** and can cause macOS to completely freeze and require a hard restart.
+
+Unfortunately, because `parted` is not available on macOS, it is currently impossible to build a bootable image without using `xyris-build`. It is recommended that all development and compilation be done using the native toolchain and bootable images be made with the use of the Docker image until an alternative to `parted` is found. We apologize for the inconvenience.
+
+### Required Packages (Standard Method)
 * Python 3
     * PiP 3 (Python Package Manager)
 * Docker (Instructions [here](https://linuxize.com/post/how-to-install-and-use-docker-on-ubuntu-20-04/) for Ubuntu)
