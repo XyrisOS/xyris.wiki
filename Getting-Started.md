@@ -6,7 +6,7 @@ While it it recommended that a Linux system is used, macOS is also viable. Unfor
 * Python 3
     * PiP 3 (Python Package Manager)
 * Docker (Instructions [here](https://linuxize.com/post/how-to-install-and-use-docker-on-ubuntu-20-04/) for Ubuntu)
-* `make`
+* `scons`
 * `qemu`
     * `qemu-system-i386`
 
@@ -29,7 +29,7 @@ If you plan on contributing to Xyris, please fork the repository so you can open
 3. Update Git Submodules (`git submodule update --init`)
 4. Build kernel (`scuba build`)
 5. Build image (`scuba image`)
-6. Run in Qemu (`make run`)
+6. Run in Qemu (`scons run-i686`)
 
 ### Scuba Commands
 
@@ -42,16 +42,13 @@ Execute these commands as `scuba [command]`.
 * clean: Remove all build products
 * debug: Build the kernel in debug mode
 * release: Build the kernel in release mode
-#### Distribution
-* image: Build the default Xyris image
-* img:  Build a Xyris image in `.img` format
-* iso: Build a Xyris image in `.iso` format
+#### Documentation
+* docs: Build kernel documentation
 #### Testing
 * test:  Build and run the unit tests (no standard output)
-* test-verbose: Build and run unit tests (with standard output)
 
 ### Running
 
-The Xyris docker image used by Scuba does not have `Qemu` installed, which is what the Xyris contributors use by default. If `make` and `qemu-system-i386` are both installed, then the `make run` command can be used to launch the Xyris `.img` image in Qemu. Otherwise, Virtual Machine software such as Virtualbox, VMWare, or Bochs should work, though they are not officially supported.
+The Xyris docker image used by Scuba does not have `qemu` installed, which is what the Xyris contributors use by default. If `scons` and `qemu-system-x86_64` are both installed, then the `scons run-i686` command can be used to launch the Xyris `.img` image in Qemu. Otherwise, Virtual Machine software such as Virtualbox, VMWare, or Bochs should work, though they are not officially supported.
 
 Additionally, VSCode is the IDE of choice for Xyris development, and as such, there are pre-made tasks for building, testing, and running Xyris.
